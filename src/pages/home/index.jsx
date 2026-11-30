@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react';
 import './styles.css'
 import '../../index.css'
 import imgdiego from '../../assets/Diego.png'
@@ -5,8 +6,36 @@ import imgprojeto01 from '../../assets/projeto_01.png'
 import imgprojeto02 from '../../assets/projeto_02.png'
 
 
-
 function Home() {
+
+    const [nome, setNome] = useState('');
+    const [mensagem, setMensagem] = useState('');
+
+    useEffect(() => {
+        document.title = 'Contato | Diego Silva';
+
+    }, []);
+
+    const handleSubmit = (event) => {
+        event.preventDefault();
+
+        if (!nome.trim() || !mensagem.trim()) {
+            alert('Preencha todos os campos!');
+            return;
+        }
+
+        const telefone = '5563999789035';
+
+        const texto = `Olá! Meu nome é ${nome}.
+        
+        ${mensagem}`;
+
+        const url = `https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`;
+
+        window.open(url, '_blank');
+    };
+
+
     return (
         <div>
             <nav className="main-navigation">
@@ -121,14 +150,14 @@ function Home() {
 
             <section id="contato" className="section-contact">
                 <h2 className="contact_title">Entre em contato</h2>
-                <form id="formZap" className="contact">
+                <form onSubmit={handleSubmit} id="formZap" className="contact">
 
                     <div className="contact_group">
-                        <input id="inputName" className="contact_input" type="text" placeholder="Seu nome" />
+                        <input value={nome} onChange={(event) => setNome(event.target.value)} id="inputName" className="contact_input" type="text" placeholder="Seu nome" />
                     </div>
 
                     <div className="contact_group">
-                        <textarea id="textMessage" className="contact_textarea" placeholder="Sua mensagem"></textarea>
+                        <textarea value={mensagem} onChange={(event) => setMensagem(event.target.value)} id="textMessage" className="contact_textarea" placeholder="Sua mensagem"></textarea>
                     </div>
 
                     <button className="contact_button" type="submit">
