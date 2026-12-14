@@ -1,0 +1,13 @@
+:root {
+    --bg-prima: #04693a;
+    --bg-secun: #fbfbfb3a;
+
+    --color-prima: #fff;
+
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lx: 6rem 2rem;
+
+    --radius: 50%;
+    --radius-md: 20px;
+}

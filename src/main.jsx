@@ -1,9 +1,10 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import Home from '../src/pages/home'
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './pages/home/App';
+import './styles/Reset.css';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Home />
+    <App />
   </StrictMode>
-)
+);

@@ -1,0 +1,49 @@
+.projects {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: var(--space-lx);
+}
+
+.projects__title {
+    color: var(--color-prima);
+}
+
+.projects__grid {
+    display: grid;
+    gap: var(--space-md);
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    padding: var(--space-lx);
+}
+
+.projects__card {
+    min-height: 350px;
+    border: solid 1px;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+}
+
+.card__img {
+    width: 100%;
+    height: 70%;
+}
+
+.card__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card__content {
+    width: 100%;
+    height: 100%;
+    padding: var(--space-sm);
+    background: var(--bg-secun);
+}
+
+.card__paragraph {
+    color: var(--color-prima);
+}

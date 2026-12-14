@@ -1,0 +1,20 @@
+.navigation {
+    position: fixed;
+    z-index: 2;
+    top: 0;
+    width: 100%;
+    background: #026135eb;
+}
+
+.navigation__list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+}
+
+.navigation__link {
+    position: relative;
+    color: var(--color-prima);
+}
