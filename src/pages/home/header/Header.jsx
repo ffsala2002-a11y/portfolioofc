@@ -1,35 +1,73 @@
 import './Header.css';
 
+import { useState, useEffect, useRef } from 'react';
 
+function Navigation() {
+    const [menuOpen, setMenuOpen] = useState(false);
+    const navigationRef = useRef(null);
 
-function Header() {
+    
+    useEffect(() => {
+        function handleClickOutside(event) {
+            if (
+                navigationRef.current &&
+                !navigationRef.current.contains(event.target)
+            ) {
+                setMenuOpen(false);
+            }
+        }
+
+        document.addEventListener('mousedown', handleClickOutside);
+
+        return () => {
+            document.removeEventListener('mousedown', handleClickOutside);
+        };
+    }, []);
 
     return (
-        <nav className='navigation'>
-            <ul className='navigation__list'>
-                <li className='navigation__item'>
-                    <a href='#inicio' className='navigation__link'>
+        <nav className="navigation" ref={navigationRef}>
+
+            <button
+                className={`navigation__toggle ${menuOpen ? 'active' : ''}`}
+                onClick={() => setMenuOpen(!menuOpen)}
+                aria-label="Abrir ou fechar menu"
+                aria-expanded={menuOpen}
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul className={`navigation__list ${menuOpen ? 'active' : ''}`}>
+
+                <li className="navigation__item">
+                    <a href="#inicio" className="navigation__link">
                         Início
                     </a>
                 </li>
-                <li className='navigation__item'>
-                    <a href='#sobre' className='navigation__link'>
+
+                <li className="navigation__item">
+                    <a href="#sobre" className="navigation__link">
                         Sobre
                     </a>
                 </li>
-                <li className='navigation__item'>
-                    <a href='#projetos' className='navigation__link'>
+
+                <li className="navigation__item">
+                    <a href="#projetos" className="navigation__link">
                         Projetos
                     </a>
                 </li>
-                <li className='navigation__item'>
-                    <a href='#contato' className='navigation__link'>
+
+                <li className="navigation__item">
+                    <a href="#contato" className="navigation__link">
                         Contato
                     </a>
                 </li>
+
             </ul>
         </nav>
     );
-};
+}
 
-export default Header;
+export default Navigation;
+

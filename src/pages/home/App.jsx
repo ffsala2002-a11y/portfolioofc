@@ -1,4 +1,4 @@
-import Header from "./header/Header";
+import Navigation from "./header/Header";
 import Profile from "./profile/Profile";
 import About from "./about/About";
 import Projects from "./projects/Projects";
@@ -10,7 +10,7 @@ function App() {
         <div>
 
             <header>
-                <Header />
+                <Navigation />
             </header>
 
             <main>
