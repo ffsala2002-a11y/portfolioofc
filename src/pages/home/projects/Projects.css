@@ -14,11 +14,14 @@
     display: grid;
     gap: var(--space-md);
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+    justify-content: center;
     padding: var(--space-lx);
 }
 
 .projects__card {
     min-height: 350px;
+    height: auto;
     border: solid 1px;
     overflow: hidden;
     border-radius: var(--radius-md);
