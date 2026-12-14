@@ -14,7 +14,7 @@
 }
 
 .about__content {
-    min-width: 400px;
+    min-width: 350px;
     max-width: 500px;
     border: solid 1px #908f8f;
     border-radius: var(--radius-md);
