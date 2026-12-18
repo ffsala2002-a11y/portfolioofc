@@ -7,6 +7,8 @@ function Contact() {
     const [nome, setNome] = useState("");
     const [mensagem, setMensagem] = useState("");
 
+    const telefone = "5563999789035";
+
     function enviarMensagem(e) {
         e.preventDefault();
 
@@ -15,7 +17,11 @@ function Contact() {
             return;
         }
 
-        alert(`Obrigado, ${nome}! Mensagem enviada.`);
+        const texto = `Olá! Meu nome é ${nome}.\n\n${mensagem}`;
+
+        const url = `https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`;
+
+        window.open(url, "_blank");
 
         setNome("");
         setMensagem("");
