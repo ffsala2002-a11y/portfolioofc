@@ -102,7 +102,7 @@
 
     .navigation__list.active {
         display: flex;
-        background: var(--bg-secun);
+        background: var(--bg-quart);
     }
 
     .navigation__item {
