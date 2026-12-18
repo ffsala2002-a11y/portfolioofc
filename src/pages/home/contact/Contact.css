@@ -1,0 +1,118 @@
+.contact {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: var(--bg-prima);
+    font-family: Arial, sans-serif;
+    padding: var(--space-lx);
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 550px;
+    padding: 40px;
+    background: var(--bg-secun);
+    border-radius: 20px;
+}
+
+.contact__title {
+    color: var(--color-prima);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    color: #e2e8f0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    background: #0b1120;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    outline: none;
+    color: white;
+    font-size: 15px;
+    font-family: inherit;
+    transition: 0.3s ease;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #64748b;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #818cf8;
+    box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.15);
+}
+
+.contact button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #6366f1;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: 0.3s ease;
+}
+
+.contact button:hover {
+    background: #4f46e5;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+}
+
+.contact button span {
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.contact button:hover span {
+    transform: translateX(5px);
+}
+
+.contact-footer {
+    display: block;
+    margin-top: 22px;
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .contact-container {
+        padding: 25px 20px;
+    }
+
+    .contact-header h2 {
+        font-size: 27px;
+    }
+}
