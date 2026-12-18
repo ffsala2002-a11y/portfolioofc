@@ -1,8 +1,8 @@
-import Navigation from "./header/Header";
-import Profile from "./profile/Profile";
-import About from "./about/About";
-import Projects from "./projects/Projects";
-import Contact from "./contact/Contact";
+import Navigation from "./home/header/Header";
+import Profile from "./home/profile/Profile";
+import About from "./home/about/About";
+import Projects from "./home/projects/Projects";
+import Contact from "./home/contact/Contact";
 
 
 function App() {

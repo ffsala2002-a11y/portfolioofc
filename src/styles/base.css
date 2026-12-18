@@ -1,15 +1,22 @@
 :root {
-    --bg-prima: #04693a;
+    --bg-prima: #000523;
     --bg-secun: #fbfbfb3a;
-    --bg-terc: #04693af1;
-    --bg-quart: #177849;
+    --bg-terc: #000523;
+    --bg-quart: #0e1126;
+    --bg-quin: #0b1120;
+    --bg-sext: #4f46e5;
+    --bg-set: #0f840f;
 
     --color-prima: #fff;
     --color-secun: #fbfbfb3a;
+    --color-terc: #64748b;
 
     --space-sm: 0.5rem;
     --space-md: 1rem;
     --space-lx: 6rem 2rem;
+
+    --font-title: 40px;
+    --font-medium: 35px;
 
     --radius: 50%;
     --radius-md: 20px;

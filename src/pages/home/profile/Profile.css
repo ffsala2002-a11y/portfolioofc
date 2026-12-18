@@ -8,7 +8,7 @@
 }
 
 .main__img {
-    width: 200px;
+    width: 180px;
     border: var(--border);
     border-radius: var(--radius);
     animation: bounce 5s linear infinite;
@@ -22,6 +22,7 @@
 }
 
 .content__title {
+    font-size: var(--font-title);
     color: var(--color-prima)
 }
 
@@ -31,6 +32,7 @@
 
 
 @keyframes bounce {
+
     0%,
     100% {
         transform: translateY(-20px) scale(1.1);
@@ -38,5 +40,11 @@
 
     50% {
         transform: translate(0) scale(1);
+    }
+}
+
+@media (max-width: 768px) {
+    .content__title {
+        font-size: var(--font-medium);
     }
 }

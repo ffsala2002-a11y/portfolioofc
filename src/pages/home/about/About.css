@@ -10,6 +10,7 @@
 }
 
 .about__title {
+    color: var(--font-title);
     color: var(--color-prima);
 }
 
@@ -23,3 +24,8 @@
     color: var(--color-prima);
 }
 
+@media (max-width: 768px) {
+    .about__title {
+        font-size: var(--font-medium);
+    }
+}
