@@ -24,6 +24,8 @@
 
 
 .navigation__link {
+    display: flex;
+    gap: var(--space-sm);
     position: relative;
     text-decoration: none;
     color: var(--color-prima);
@@ -110,7 +112,7 @@
     }
 
     .navigation__link {
-        display: block;
+        display: flex;
         padding: 15px 20px;
     }
 
