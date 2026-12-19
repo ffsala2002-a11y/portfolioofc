@@ -3,6 +3,7 @@ import Profile from "./home/profile/Profile";
 import About from "./home/about/About";
 import Projects from "./home/projects/Projects";
 import Contact from "./home/contact/Contact";
+import Footer from './home/footer/Footer'
 
 
 function App() {
@@ -29,6 +30,10 @@ function App() {
             <section>
                 <Contact />
             </section>
+
+            <footer>
+                <Footer />
+            </footer>
 
         </div>
     );

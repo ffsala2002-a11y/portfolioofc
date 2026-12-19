@@ -90,11 +90,6 @@
     box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
 }
 
-.contact button span {
-    font-size: 20px;
-    transition: 0.3s;
-}
-
 .contact button:hover span {
     transform: translateX(5px);
 }

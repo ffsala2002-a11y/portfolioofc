@@ -64,7 +64,6 @@ function Contact() {
 
                         <button type="submit">
                             Enviar mensagem
-                            <span>→</span>
                         </button>
 
                     </form>
