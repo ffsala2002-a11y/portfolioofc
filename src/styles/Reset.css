@@ -7,12 +7,29 @@
     box-sizing: border-box;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
 html {
     scroll-behavior: smooth;
 }
 
 body {
     overflow-x: hidden;
+}
+
+body::-webkit-scrollbar {
+    width: 10px;
+    background: var(--bg-prima);
+}
+
+body::-webkit-scrollbar-thumb {
+    height: 20px;
+    border-radius: 999px;
+    cursor: pointer;
+    background: rgb(4, 14, 59);
+}
+
+body::-webkit-scrollbar-thumb:hover {
+    background: rgb(3, 21, 103);
 }
 
 body,
